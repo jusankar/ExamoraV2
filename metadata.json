@@ -1,0 +1,8 @@
+{
+  "name": "Examora",
+  "description": "CBSE Class X question paper preparation and answer sheet correction assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
